@@ -2,18 +2,18 @@ class MslxDaemon < Formula
   desc "Cross-platform Minecraft Server Manager"
   homepage "https://mslx.mslmc.cn/"
 
-  version "1.8.1"
+  version "1.8.2"
 
   license "AGPL-3.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/MSLTeam/MSLX/releases/download/v1.8.1/MSLX-Daemon_v1.8.1_osx-arm64.tar.gz"
-    sha256 "a99dfe05a473fdb68d046ea49f61a54e25db96d7a8cd15002b6a492ac0e8fe7e"
+    url "https://github.com/MSLTeam/MSLX/releases/download/v1.8.2/MSLX-Daemon_v1.8.2_osx-arm64.tar.gz"
+    sha256 "327b7b1fc96a6ae5991198108c9ec65b6fc92a1db0d88bec5b92d3744cd17dba"
   end
 
   if Hardware::CPU.intel?
-    url "https://github.com/MSLTeam/MSLX/releases/download/v1.8.1/MSLX-Daemon_v1.8.1_osx-x64.tar.gz"
-    sha256 "a808ed1f9c2ee0168de8e36d854a971f9fca798d074940b18b755b7d259a425e"
+    url "https://github.com/MSLTeam/MSLX/releases/download/v1.8.2/MSLX-Daemon_v1.8.2_osx-x64.tar.gz"
+    sha256 "672d52f8d6673ff1ee3b891222e1e1f10935503d19786009d2b583efa4298876"
   end
 
   livecheck do
